@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+html, body, #app {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: transparent;
+}
+
+body {
+  @apply text-slate-100 overflow-hidden select-none;
+}
+
+/* --- LE CORRECTIF EST ICI --- */
+/* Cela tue la bordure de focus par défaut de WebView2 sur tous les éléments */
+* {
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+*:focus {
+  outline: none !important;
+}
+/* --------------------------- */

@@ -1,29 +1,29 @@
 {
-  "name": "AdvancedShutdown",
-  "version": "1.8.0",
-  "description": "Program when your pc will shutdown",
-  "main": "index.js",
+  "name": "advanced-shutdown",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "electron-webpack dev",
-    "build": "electron-webpack && electron-builder"
-  },
-  "author": "Dylan Aumis (aumis.dylan@gmail.com)",
-  "license": "ISC",
-  "devDependencies": {
-    "css-loader": "^0.28.11",
-    "electron": "^2.0.2",
-    "electron-builder": "^20.15.1",
-    "electron-webpack": "^2.1.2",
-    "vue": "^2.5.16",
-    "vue-loader": "^15.2.4",
-    "vue-template-compiler": "^2.5.16",
-    "webpack": "^4.12.0"
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
   },
   "dependencies": {
-    "chokidar": "^2.0.3",
-    "node-cmd": "^3.0.0",
-    "source-map-support": "^0.5.6",
-    "vuetify": "^1.0.19"
+    "@tailwindcss/vite": "^4.3.0",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "lucide-vue-next": "^1.0.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^4.3.0",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3",
+    "vue-tsc": "^2.1.10"
   }
 }

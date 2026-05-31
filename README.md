@@ -1,19 +1,7 @@
-   ![alt text](https://github.com/DylanAumis/Advanced-Shutdown/blob/main/build/icon.ico?raw=true) 
-# Advanced-Shutdown
+# Tauri + Vue + TypeScript
 
-A tool to program when do you want to shutdown your computer
+This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
 
-## To install depedencies
-```
- npm install
-```
-## To start the program
-```
- npm start
-```
-## You can build it with
+## Recommended IDE Setup
 
-```
- npm run build
-```
-# You can get the latest release for use [here](https://github.com/DylanAumis/Advanced-Shutdown/releases)
+- [VS Code](https://code.visualstudio.com/) + [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.volar) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
