@@ -13,8 +13,8 @@
     "windows": [
       {
         "title": "Advanced Shutdown",
-        "width": 780,
-        "height": 520,
+        "width": 850,
+        "height": 550,
         "resizable": false,
         "decorations": false,
         "transparent": true,
